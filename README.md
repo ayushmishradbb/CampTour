@@ -1,8 +1,8 @@
-# YelpCamp
-YelpCamp is a full-stack web Application  designed to feature, rate, and review different campgrounds, 
+# CampTour
+CampTour is a full-stack web Application  designed to feature, rate, and review different campgrounds, 
 The app performs CRUD operations for users, the campground, and the reviews. 
 
-YelpCamp will play an essential role in making decisions like choosing a campground. This system heavily relies on individuals voluntarily submitting reviews to build a reputation for nearby businesses.
+CampTour will play an essential role in making decisions like choosing a campground. This system heavily relies on individuals voluntarily submitting reviews to build a reputation for nearby businesses.
 
 Functionalities : 
  
